@@ -1,0 +1,6 @@
+{
+  "name": "The S Buildbook",
+  "description": "A public career-building and personal execution platform transforming six structured worksheets into a private, trackable workspace with real-world project shipping, analytics, and an isolated admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
